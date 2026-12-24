@@ -1,0 +1,59 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "simopeace",
+  "version": "1.0.0",
+  "description": "Practical help with conflict: understand what a fight is really about, cool it down, write the message or apology, mediate, and find a fair way out. Techniques from Ferdowsi's Shahnameh as studied in Dr. Mohammad Reza Keyvanfar's doctoral thesis on peace. English and Farsi.",
+  "author": {
+    "name": "Ali Keyvanfar"
+  },
+  "homepage": "https://github.com/alikeyvanfar-source/simopeace",
+  "repository": "https://github.com/alikeyvanfar-source/simopeace",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "peacemaking",
+    "conflict-resolution",
+    "mediation",
+    "reconciliation",
+    "apology",
+    "communication",
+    "shahnameh",
+    "ferdowsi",
+    "persian-literature",
+    "farsi"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "SimoPeace",
+        "shortDescription": "Peacemaking from the Shahnameh",
+        "longDescription": "SimoPeace helps you make peace in everyday life: an argument at home, a hard conversation at work, a family that has stopped talking, a message you don't know how to answer.\n\nTell it what happened. It helps you see what the fight is really about, find words that cool it down, prepare an apology or a boundary, mediate between two people, or look for a third way when both choices are bad.\n\nIts methods come from Ferdowsi's Shahnameh, the Persian Book of Kings, as studied by Dr. Mohammad Reza Keyvanfar, who read this famous book of wars for the many ways its heroes try to avoid them. You don't need to know the book. If you love it, you can also explore its stories and verses about peace.\n\nWorks in English and Farsi. For everyday conflicts, teachers, families and teams. It is not therapy, legal advice or an emergency service, and it won't push you to reconcile with someone who is hurting you.",
+        "developerName": "Ali Keyvanfar",
+        "category": "Other",
+        "capabilities": [
+          "Calm a conflict",
+          "Draft messages and apologies",
+          "Plan a mediation",
+          "Explore peace in the Shahnameh"
+        ],
+        "defaultPrompt": [
+          "My brother and I haven't spoken for months. How do I start?",
+          "Help me answer this angry message without making it worse.",
+          "چطور بین دو نفر که با هم قهرند میانجی‌گری کنم؟"
+        ],
+        "brandColor": "#0F6B72",
+        "brandColorDark": "#5FC4C0",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      },
+      "publication": {
+        "release_notes": "First release: seven peacemaking moves, the stories and checked verses behind them, and help in English and Farsi.",
+        "translations": {
+          "fa-IR": {
+            "subtitle": "آشتی‌جویی با الهام از شاهنامه",
+            "description": "سیموپیس کمک می‌کند در زندگی روزمره آشتی برقرار کنید: دعوای خانگی، گفت‌وگوی سخت سر کار، قهر خانوادگی، یا پیامی که نمی‌دانید چطور جوابش را بدهید.\n\nبگویید چه شده است. با هم می‌بینیم دعوا واقعاً سر چیست، حرفی پیدا می‌کنیم که فضا را آرام کند، و برای عذرخواهی، میانجی‌گری یا راه سوم آماده می‌شویم.\n\nروش‌ها برگرفته از شاهنامهٔ فردوسی و رسالهٔ دکتری دکتر محمدرضا کیوان‌فر دربارهٔ صلح‌دوستی در آن است.\n\nجای درمان، مشاورهٔ حقوقی یا اورژانس را نمی‌گیرد."
+          }
+        }
+      }
+    }
+  }
+}

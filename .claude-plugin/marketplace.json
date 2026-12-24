@@ -1,0 +1,15 @@
+{
+  "name": "simopeace",
+  "owner": {
+    "name": "Ali Keyvanfar"
+  },
+  "metadata": {
+    "description": "Practical help with conflict, inspired by Ferdowsi's Shahnameh."
+  },
+  "plugins": [
+    {
+      "name": "simopeace",
+      "source": "./"
+    }
+  ]
+}

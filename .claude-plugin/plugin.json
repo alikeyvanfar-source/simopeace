@@ -1,0 +1,24 @@
+{
+  "name": "simopeace",
+  "displayName": "SimoPeace",
+  "version": "1.0.0",
+  "description": "Practical help with conflict: understand what a fight is really about, cool it down, write the message or apology, mediate, and find a fair way out. Techniques from Ferdowsi's Shahnameh as studied in Dr. Mohammad Reza Keyvanfar's doctoral thesis on peace. English and Farsi.",
+  "author": {
+    "name": "Ali Keyvanfar"
+  },
+  "homepage": "https://github.com/alikeyvanfar-source/simopeace",
+  "repository": "https://github.com/alikeyvanfar-source/simopeace",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "peacemaking",
+    "conflict-resolution",
+    "mediation",
+    "reconciliation",
+    "apology",
+    "communication",
+    "shahnameh",
+    "ferdowsi",
+    "persian-literature",
+    "farsi"
+  ]
+}
