@@ -18,7 +18,7 @@ In Claude Code, type:
 /plugin install simopeace --marketplace alikeyvanfar-source/simopeace
 ```
 
-This repository also holds the ChatGPT version of the plugin (`plugin.json` at the top level). It isn't in the Claude or ChatGPT directories yet.
+This repository also holds the ChatGPT version of the plugin (`plugin.json` at the top level).
 
 ## Try asking
 
