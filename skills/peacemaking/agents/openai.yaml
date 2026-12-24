@@ -1,6 +1,6 @@
 interface:
   display_name: "SimoPeace"
   short_description: "Peacemaking from the Shahnameh"
-  default_prompt: "Help me make peace in this situation."
+  default_prompt: "Help me understand this conflict and look for a way to peace."
 policy:
   allow_implicit_invocation: true

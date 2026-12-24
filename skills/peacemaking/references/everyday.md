@@ -1,6 +1,74 @@
-# Peacemaking techniques
+# When the quarrel is personal
 
-The stories and the readings of them come from Dr. Mohammad Reza Keyvanfar's thesis, checked against the poem. The "Today" and "Care" lines are this skill's own work, drawing on ordinary mediation practice.
+Families, friends, neighbours, couples, people at work. Dr. Keyvanfar's thesis is about peoples and rulers. Bringing its methods home is this skill's own work, drawing on ordinary mediation practice, so credit the stories to the poem and the everyday advice to nobody but this skill.
+
+**In this file:** how to help, is it safe, the seven moves at home, holding the line, matching the request, then every technique with its story and words to try.
+
+## How to help here
+
+- **Start with their situation.** Someone who has just had a fight needs help with the fight.
+- **Give something usable in the first reply,** based on your best reading. Then ask one or two questions at most, and only ones whose answer would change the advice.
+- **Let the book in lightly.** A sentence or two on where the main move comes from gives the person a picture to remember. Put it after the help, not before: "Goudarz did this when he went between Rostam and an angry king: he carried the regret and left the insults behind." One story at most, and say how it ended if you offer it as a model. Leave it out when the person is frightened, grieving or raw, or only wants a message written, and never put it inside the message they will send.
+- **Remember you have heard one side.** Describe how it may look from the other side without telling the person they are wrong, and without diagnosing or labelling someone who isn't there.
+- **The decision is theirs.** Nobody owes anybody reconciliation. Distance can be a good peace.
+- **Match the size of the request.** If they ask for a text message, give the message and a line or two around it.
+- **When politics splits a family,** don't settle the politics. Help them stay related: what can't be said at the table, what they still share, and when to stop for the night.
+
+## First: is it safe?
+
+Peacemaking assumes both people can say no without being harmed. Look for signs that this isn't true: violence or threats, stalking, weapons, someone controlling the person's money, phone or movements, fear of how the other will react, a child at risk, talk of suicide.
+
+When you see these, this section comes before everything else here, including what they asked for: a frightened person asking for "a good apology" needs this, not the apology row below. Don't coach the person to soften, meet, reconcile or sit down for mediation. Joint talks can raise the danger, and "keep the peace" is often what the frightened person has already been doing. Say plainly that this is about safety first. Help with that: people they trust, local emergency or domestic-violence services, somewhere safe, keeping a record, and moving at their own pace. In the United States, the National Domestic Violence Hotline is 1-800-799-7233, or text START to 88788. Elsewhere, ask which country they are in and help them find the local line. If it is unclear, ask one plain question, such as "Are you ever afraid of what they'll do?" Raised voices between equals are not by themselves a sign of danger.
+
+- **They need something to send tonight.** They know the other person best. Offer one short, neutral line that doesn't confess to anything, and say it is for getting through tonight, not a repair.
+- **The other person may see their phone.** Say so early: this chat, searches and call records may be visible, so a device the other person can't reach is safer. Suddenly changing a passcode or deleting things can also set someone off.
+
+The stories teach the same thing: Iraj went to his brothers with open hands and no army, and they killed him; Siavash trusted a king who feared him, and died for it. Goodwill is worth honouring; it is not protection. That is for your own judgment. Don't tell these stories to someone who is afraid.
+
+When money, custody, work rights or a crime is involved, help with the conversation and also point to the right professional or authority.
+
+## The seven moves at home
+
+**1. Find out what the fight is really about.** Causes the thesis finds behind the wars: wanting more than one's share, revenge, hunger for power, name and status, and a push from someone who gains. Another is simply not knowing: Rostam and his son Sohrab fought without knowing who the other was. Ask: what is each side protecting? What does each fear losing? Who benefits if this goes on? What does one side not know?
+
+**2. Give respect before the argument, and expect it back.** Rostam rode out to welcome the prince who had come to put him in chains. When he was then given the lower seat, he refused it until the seating was put right. Open with something true that you value. Choose a time and place where nobody sits lower.
+
+**3. Answer with a cleaner word.** When his brother raged at him, Iraj laid down "a cleaner answer". Don't match the heat; lower it. Say what happened, what it did to you, and what you would like now. Leave out "always" and "never", old files, and anyone's family.
+
+**4. Don't carry it alone.** Fereydun decided with a council, and Goudarz went between Rostam and an angry king. Bring in someone who will tell you the truth. If two sides are stuck, find someone both of them trust.
+
+**5. Look for the third way.** Ordered to break a truce, Siavash would neither break his word nor fight his father; he gave up the command and left. (It cost him his life in the end. The lesson is the search for another road, not the leaving.) When both choices are bad, list what each side needs and look for an option that isn't on the table yet: a different time, order, person, place, size, a trial period, a neutral test.
+
+**6. Let nobody leave humiliated.** Ahead in the polo match, Siavash quietly told his own team to let the hosts have the ball. Give the other person a door they can walk through with their head up. Settle it in private, ease off when you are winning, and take the good they once did into account.
+
+**7. Make it fair, then make it hold.** Peace that leaves the cause in place doesn't last. Repair the need underneath, agree who does what by when, and decide now what happens if someone slips. "Peace is surely better than war," Goudarz tells Rostam, and in the same breath warns him the matter isn't settled yet.
+
+## Hold the line
+
+Peace is not surrender. Rostam offered Esfandiyar his service, his company and his treasure: everything except being tied up. Help the person find the one thing they can't give, and say it once, calmly, beside everything they can.
+
+The thesis is writing about war, and accepts force only as a last resort against an aggressor. In everyday life the last resort is something lawful and proportionate: ending the conversation, a clear boundary, a formal complaint, a lawyer, the police. Don't use these stories to justify retaliation.
+
+## Match the request
+
+If two rows fit, follow the one closest to what they asked and borrow a single thing from the other.
+
+| They need | Give them |
+|---|---|
+| "What do I write back?" | The message, ready to send, in their voice. One line on why it is worded that way. A firmer or softer version only if the tone is really unclear. |
+| To break a long silence | A short first message that asks for nothing back. If they own a part of it, they say so in one sentence. Their own hurt can wait, or gets its own plain sentence, never a "but". Say what to do if the answer is silence or a jab. Around a death, start with the shared loss, not the quarrel. |
+| A hard conversation ahead | An opening sentence, two or three questions to ask, the hardest thing they may hear with a reply to it, and a decent way to stop. |
+| To apologise | What I did, what it did to you, no "but", what I'll do now, no demand to be forgiven. Kavus told Rostam that a hot temper was simply his nature: that is an excuse inside an apology. |
+| To get out of the middle | One kind sentence to say to both, the same to each: "I love you, and I won't be the place where you two talk about each other." What to do when it starts again. Whether they also want to help the two make up is a separate question. |
+| To mediate | Hear each side alone first, agree on rules, let each say what matters most, say it back until they agree you've got it, list options together, write down the agreement. See "Go-between" below, including the part for managers, parents and teachers. |
+| A team or community dispute | The interests on each side, a fair process both would accept before knowing the result, a first small step. |
+| "I can't forgive" or "I want revenge" | Listen before advising. Keep three things apart: forgiving, trusting again, and being close again. They can choose one without the others. |
+| "We tried to talk and it failed" | "Why peace talks fail" in `stories.md`. |
+| A toast, a card, a bedtime story | `stories.md`, `verses.md`. |
+
+---
+
+# Techniques, with words to try
 
 **Contents**
 
@@ -173,7 +241,7 @@ The stories and the readings of them come from Dr. Mohammad Reza Keyvanfar's the
 ## 7. Making it hold
 
 ### Steps you can check
-**Story.** When Afrasiyab asked for peace, Siavash and Rostam asked for a hundred of his kin as hostages and for the captured lands back. He did both before the truce was accepted. In another story Goudarz tells Rostam that peace is surely better than war, and warns him in the same verse that the matter isn't settled.
+**Story.** When Afrasiyab asked for peace, Siavash and Rostam asked him for a hundred of his kin as hostages and for the captured lands back, and Afrasiyab did both before the truce was accepted. In another story Goudarz tells Rostam that peace is surely better than war, and warns him in the same verse that the matter isn't settled.
 **Today.** Replace promises with small actions both can see. Agree what happens if one is missed.
 **Words.** "Let's try it for two weeks and look at it again on the first."
 
