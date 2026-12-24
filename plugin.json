@@ -43,7 +43,8 @@
         "brandColor": "#0F6B72",
         "brandColorDark": "#5FC4C0",
         "composerIcon": "./assets/icon.png",
-        "logo": "./assets/icon.png"
+        "logo": "./assets/icon.png",
+        "privacyPolicyURL": "https://github.com/alikeyvanfar-source/simopeace/blob/main/PRIVACY.md"
       },
       "publication": {
         "release_notes": "First release: seven peacemaking moves, the stories and checked verses behind them, and help in English and Farsi.",
