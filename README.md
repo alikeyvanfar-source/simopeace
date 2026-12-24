@@ -18,8 +18,6 @@ In Claude Code, type:
 /plugin install simopeace --marketplace alikeyvanfar-source/simopeace
 ```
 
-This repository also holds the ChatGPT version of the plugin (`plugin.json` at the top level).
-
 ## Try asking
 
 - "My brother and I haven't spoken since the funeral. How do I start?"
