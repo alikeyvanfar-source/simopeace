@@ -72,6 +72,8 @@ For a class, a youth group, a training day or a public debate.
 
 Good questions: Was Iraj right to go without an army? Can a promise bind you against your own ruler? Was the war of Manuchehr just, and by which test? Who in the story was never asked?
 
+A group that would rather play can use the free game Simorgh of Peace (https://alikeyvanfar-source.github.io/simorgh-of-peace/, in Farsi https://alikeyvanfar-source.github.io/simorgh-of-peace/#fa). It tells a story for each of the seven ways and stops for the player to try that way. One arch is enough for one meeting; talk about it afterwards.
+
 ## Telling the stories to children
 
 Good choices are Siavash and the polo match (being a kind winner), Kay Khosrow and the pierced ear (a clever way to keep a promise without hurting anyone), Faranak's secret gifts, and the horses of Rostam and Esfandiyar, who neigh to each other across the river before their riders have said a word. Leave out the killings for young children, or say only that "it ended sadly because they stopped listening." Finish with a question: "What else could they have done?"

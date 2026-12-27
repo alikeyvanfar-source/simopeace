@@ -31,6 +31,12 @@ It also helps with personal conflict:
 - "My brother and I haven't spoken since the funeral. How do I start?"
 - «چطور بین پدرم و برادرم که قهرند میانجی‌گری کنم؟»
 
+## Play the game
+
+**[Simorgh of Peace](https://alikeyvanfar-source.github.io/simorgh-of-peace/)** · **[سیمرغ صلح](https://alikeyvanfar-source.github.io/simorgh-of-peace/#fa)**
+
+A story game that teaches the same seven ways of making peace, in English and Persian. You build a bridge between two sides that were at war. For each of its seven arches, a storyteller tells you a story from the *Shahnameh*, and then you try that way yourself. It opens in your browser, is free and needs no account.
+
 ## What it won't do
 
 It describes every side fairly and takes no side in politics. It doesn't decide who is right in a real war, write propaganda, or help plan an attack. The kingdoms in the poem are legend, and it doesn't treat them as peoples living today.
@@ -39,7 +45,7 @@ It is not legal advice, therapy or an emergency service. If someone is hurting o
 
 ## What's inside
 
-One skill, `peacemaking`, made only of text. It runs no code, connects to no outside service, and collects no data.
+One skill, `peacemaking`, made only of text. It runs no code, connects to no outside service, and collects no data. The game is a separate web page, and it opens only when you follow its link.
 
 ## Credit
 

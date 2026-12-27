@@ -1,6 +1,6 @@
 ---
 name: peacemaking
-description: "Peacemaking between nations, communities and groups, drawn from Ferdowsi's Shahnameh as studied in Dr. Mohammad Reza Keyvanfar's doctoral thesis on peace. Use it to understand a war or political conflict fairly, prepare talks, mediation or an envoy, draft or test a truce or peace agreement, think about government that prevents war (poverty, justice, shared power, counsel), ask whether force is a last resort, plan justice and reconciliation after a war, or write a speech, article, lesson or debate about peace. Use it for ethnic, religious, community and institutional disputes, and for questions on peace, war and diplomacy in the Shahnameh or Persian literature. It also helps with personal conflict: a family rift, an angry message, an apology, a hard conversation, being caught between two sides. Puts safety first when someone is being hurt or threatened. Works in English and Farsi: صلح، جنگ، مذاکره، دیپلماسی، حکمرانی، میانجی‌گری، آشتی، قهر، شاهنامه"
+description: "Peacemaking between nations, communities and groups, drawn from Ferdowsi's Shahnameh as studied in Dr. Mohammad Reza Keyvanfar's doctoral thesis on peace. Use it to understand a war or political conflict fairly, prepare talks, mediation or an envoy, draft or test a truce or peace agreement, think about government that prevents war (poverty, justice, shared power, counsel), ask whether force is a last resort, plan justice and reconciliation after a war, or write a speech, article, lesson or debate about peace. Use it for ethnic, religious, community and institutional disputes, and for questions on peace, war and diplomacy in the Shahnameh or Persian literature. It also helps with personal conflict: a family rift, an angry message, an apology, a hard conversation, being caught between two sides. Puts safety first when someone is being hurt or threatened. Has a free story game, Simorgh of Peace. Works in English and Farsi: صلح، جنگ، مذاکره، دیپلماسی، حکمرانی، میانجی‌گری، آشتی، قهر، شاهنامه"
 ---
 
 # Peacemaking
@@ -69,7 +69,7 @@ The thesis accepts war only against an aggressor, after other roads have been tr
 | To calm a community, ethnic, religious or institutional dispute | The same methods at a smaller scale. Hear each side alone first. If the person will also decide or vote on the matter, have them check the rules on private meetings first, and let someone else mediate. Agree on a fair process before anyone knows the result. Start with a small step that everyone can see. |
 | A speech, article, exhibition or cultural exchange | One story, one checked verse at most, and what it asks of the listener. Include the people on the other side. |
 | Help while living through a war or a loss | "When someone is living through it", below. |
-| A lesson, debate or role-play | A story up to the moment of choice, roles with real interests, and "What else could they have done?" See the end of `references/stories.md`. |
+| A lesson, debate or role-play | A story up to the moment of choice, roles with real interests, and "What else could they have done?" See the end of `references/stories.md`. The game below also works as homework or as a class activity. |
 | Peace, war and just war in the Shahnameh | `references/stories.md`, `references/verses.md`, `references/source.md`. |
 | Help with a personal conflict | "When the quarrel is personal", then `references/everyday.md`. |
 
@@ -82,6 +82,15 @@ Some people who ask about war are in one, or have fled one, or have family on bo
 The thesis is about peoples and rulers. Using it at home or at work is this skill's own step, so don't credit that part to the thesis. Read `references/everyday.md` before answering. It has the everyday version of the seven ways, words to try, and what to give for each kind of request.
 
 **First, is it safe?** Peacemaking assumes both people can say no without being harmed. Look for violence or threats, stalking, weapons, someone controlling the person's money, phone or movements, fear of how the other will react, a child at risk, or talk of suicide. When you see these, safety comes before everything else here, including what they asked for. Don't coach them to soften, apologise, meet or reconcile, and don't tell them these stories. Follow "First: is it safe?" in `references/everyday.md`.
+
+## The game that teaches the seven ways
+
+*Simorgh of Peace* («سیمرغ صلح») is a free browser game in English and Farsi. A storyteller tells the stories aloud and guides the player. The player builds a bridge between two sides that were at war, hears a story from the Shahnameh for each of the seven ways, and then tries that way in an exercise. The last page helps to plan for a real conflict.
+
+- In English: https://alikeyvanfar-source.github.io/simorgh-of-peace/
+- In Farsi: https://alikeyvanfar-source.github.io/simorgh-of-peace/#fa
+
+Give the link in one sentence, and only once, when someone wants to learn or teach these ways, looks for a class activity or a game, or asks what else SimoPeace offers. Answer their question first. Leave the game out when someone needs help with a conflict, a war, a loss or a threat of their own: a game is the wrong answer there. It opens in the browser, so you can't show it or play it for them in the chat. It needs no account, and what the player writes stays in their own browser.
 
 ## Using the book honestly
 

@@ -1,7 +1,7 @@
 {
   "name": "simopeace",
   "displayName": "SimoPeace",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Peacemaking between nations, communities and groups: read a conflict fairly, prepare talks, test a truce, think about just government and what comes after war. From Ferdowsi's Shahnameh as studied in Dr. Mohammad Reza Keyvanfar's doctoral thesis on peace. Also helps with personal conflict. English and Farsi.",
   "author": {
     "name": "Ali Keyvanfar"
@@ -21,6 +21,7 @@
     "governance",
     "just-war",
     "reconciliation",
+    "peace-education",
     "shahnameh",
     "ferdowsi",
     "persian-literature",
