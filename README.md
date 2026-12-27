@@ -19,9 +19,15 @@ If you see "Workspace plugin upload permission required", you are in a work or s
 - «شاهنامه دربارهٔ پیمان صلح و پیمان‌شکنی چه می‌گوید؟»
 - "My brother and I haven't spoken for months. How do I start?"
 
+## Play the game
+
+**[Simorgh of Peace](https://alikeyvanfar-source.github.io/simorgh-of-peace/)** · **[سیمرغ صلح](https://alikeyvanfar-source.github.io/simorgh-of-peace/#fa)**
+
+A free story game in English and Persian that teaches the same seven ways of making peace. It opens in your browser and needs no account.
+
 ## Good to know
 
-- This is version 1.1.0. A copy added from a ZIP does not update itself; come back here for newer versions.
+- This is version 1.2.0. A copy added from a ZIP does not update itself; come back here for newer versions.
 - It takes no side in politics and doesn't decide who is right in a real war.
 - It is not therapy, legal advice or an emergency service. If someone is hurting or frightening you, it puts your safety first.
 - It is made only of text. It runs no code and connects to no outside service. See the [privacy note](https://github.com/alikeyvanfar-source/simopeace/blob/main/PRIVACY.md).
