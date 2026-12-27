@@ -6,7 +6,7 @@ Ask SimoPeace to map a war or a political dispute fairly, prepare talks or a med
 
 ## Where it comes from
 
-Ferdowsi's *Shahnameh*, the Persian Book of Kings, is famous for its wars. Dr. Mohammad Reza Keyvanfar wrote his doctoral thesis on the other side of it: the many ways its kings, envoys and commanders try *not* to fight. They relieve poverty, take counsel, share power, send an envoy, keep a treaty against a king's order, and spare the defeated. He wrote that wars make innocent people homeless because of the greed and bad judgment of rulers, and that the press abroad too often paints Iranians as a warlike people. He wanted to show how deep the love of peace runs in this culture.
+Ferdowsi's *Shahnameh*, the Persian Book of Kings, is famous for its wars. Dr. Mohammad Reza Keyvanfar wrote his doctoral thesis on the other side of it: the many ways its kings, envoys and commanders try *not* to fight. They relieve poverty, take counsel, share power, send an envoy, keep a treaty against a king's order, and spare the defeated. He wrote that wars make innocent people homeless because of the greed and bad judgment of rulers, and that the press abroad too often paints Iranians as a warlike people. He wanted to show how deep the roots of peacebuilding are in this culture.
 
 This plugin turns his reading into practical help, and is offered in his memory. You don't need to know the book. If you love it, you can also explore its stories, with verses in Persian and English that were each checked against the poem.
 
@@ -25,17 +25,22 @@ In Claude Code, type:
 - "Two communities in our town are fighting over a building both call holy. How do we begin?"
 - "Plan a class debate: was Siavash right to keep the truce against his king's order?"
 - «شاهنامه دربارهٔ پیمان صلح و پیمان‌شکنی چه می‌گوید؟»
+- "Show me a preview of the game."
 
 It also helps with personal conflict:
 
 - "My brother and I haven't spoken since the funeral. How do I start?"
 - «چطور بین پدرم و برادرم که قهرند میانجی‌گری کنم؟»
 
-## Play the game
+## The game
 
-**[Simorgh of Peace](https://alikeyvanfar-source.github.io/simorgh-of-peace/)** · **[سیمرغ صلح](https://alikeyvanfar-source.github.io/simorgh-of-peace/#fa)**
+**[Simorgh of Peace](https://simopeace.org/)** · **[سیمرغ صلح](https://simopeace.org/#fa)**
 
-A story game that teaches the same seven ways of making peace, in English and Persian. You build a bridge between two sides that were at war. For each of its seven arches, a storyteller tells you a story from the *Shahnameh*, and then you try that way yourself. It opens in your browser, is free and needs no account.
+A story game that teaches the same seven ways of making peace, in English and Persian. You build a bridge between two sides that were at war. For each of its seven arches, a storyteller tells you a story from the *Shahnameh*, and then you try that way yourself. The game is still being finished.
+
+- **Watch a preview** on its page, or ask SimoPeace: "Show me a preview of the game."
+- **[Register your interest](https://simopeace.org/#register)** ([in Persian](https://simopeace.org/#fa-register)), and you will hear when the game is ready.
+- **Test it early.** Some of those who register get a passcode for a first test.
 
 ## What it won't do
 
@@ -45,8 +50,8 @@ It is not legal advice, therapy or an emergency service. If someone is hurting o
 
 ## What's inside
 
-One skill, `peacemaking`, made only of text. It runs no code, connects to no outside service, and collects no data. The game is a separate web page, and it opens only when you follow its link.
+One skill, `peacemaking`, made only of text. It runs no code, connects to no outside service, and collects no data. The game has its own web page, which opens only when you follow a link to it.
 
 ## Credit
 
-Based on the doctoral thesis of Dr. Mohammad Reza Keyvanfar, Persian Language and Literature, Islamic Azad University, Tabriz Branch: «آفاق صلح دوستی ایرانیان باستان در داستان‌های شاهنامه فردوسی (داستان‌های شاخص قهرمانی)». The thesis is summarised here, not reproduced. The help with personal conflict was added for this plugin and isn't part of the thesis. Text of this plugin: CC BY 4.0.
+Based on the doctoral thesis of Dr. Mohammad Reza Keyvanfar in Persian language and literature, "Peace Building Panorama of Ancient Iranians within Stories of Ferdowsi's Shahnameh": «آفاق صلح دوستی ایرانیان باستان در داستان‌های شاهنامه فردوسی (داستان‌های شاخص قهرمانی)». The thesis is summarised here, not reproduced. The help with personal conflict was added for this plugin and isn't part of the thesis. Text of this plugin: CC BY 4.0.

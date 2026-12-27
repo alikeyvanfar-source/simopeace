@@ -95,7 +95,7 @@ In each entry, **Story** is the poem. **The thesis** is Dr. Mohammad Reza Keyvan
 
 ### Saying what war costs
 **Story.** Rostam set out for Esfandiyar everything that would be lost whichever of them won, and how later generations would judge it. Afrasiyab himself counted cities turned into hospitals and gardens into thorns.
-**The thesis.** Ferdowsi gives hundreds of lines to the causes of war and the grief after it, and often only one or two to the blow itself. He makes the reader hate war.
+**The thesis.** Ferdowsi gives hundreds of couplets to the causes of war, and often only one or two to the blows themselves. When a war is over he condemns it sharply, in his own voice and through his heroes.
 **Today.** Name the shared loss with real figures and real places. Count both sides' dead.
 
 ---

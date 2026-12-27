@@ -2,16 +2,16 @@
 
 ## The thesis
 
-Dr. Mohammad Reza Keyvanfar (دکتر محمدرضا کیوان‌فر) wrote his doctoral thesis in Persian Language and Literature at the Islamic Azad University, Tabriz Branch. His supervisor was Dr. Parvaneh Adelzadeh and his advisor Dr. Kamran Pashaei Fakhri.
+Dr. Mohammad Reza Keyvanfar (دکتر محمدرضا کیوان‌فر) wrote his doctoral thesis in Persian language and literature. His supervisor was Dr. Parvaneh Adelzadeh and his advisor Dr. Kamran Pashaei Fakhri.
 
 - **Persian title:** «آفاق صلح دوستی ایرانیان باستان در داستان‌های شاهنامه فردوسی (داستان‌های شاخص قهرمانی)»
-- **English, plain sense:** "Horizons of peace-loving among the ancient Iranians in the stories of Ferdowsi's Shahnameh (the major heroic stories)"
+- **English title:** "Peace Building Panorama of Ancient Iranians within Stories of Ferdowsi's Shahnameh"
 
 **Suggested citation**
 
-> Keyvanfar, Mohammad Reza. «آفاق صلح دوستی ایرانیان باستان در داستان‌های شاهنامه فردوسی (داستان‌های شاخص قهرمانی)». Doctoral thesis, Persian Language and Literature, Islamic Azad University, Tabriz Branch.
+> Keyvanfar, Mohammad Reza. «آفاق صلح دوستی ایرانیان باستان در داستان‌های شاهنامه فردوسی (داستان‌های شاخص قهرمانی)». [Peace Building Panorama of Ancient Iranians within Stories of Ferdowsi's Shahnameh]. Doctoral thesis, Persian language and literature.
 
-The copy used to make this skill does not state the year of defence. If asked, say that the year isn't recorded here. Don't guess.
+The year and the university aren't given here. If asked, say so. Don't guess.
 
 This skill was made in his memory, so that his reading of the Shahnameh can be of use to people who will never open the thesis.
 
@@ -19,9 +19,9 @@ This skill was made in his memory, so that his reading of the Shahnameh can be o
 
 The purpose he states is public, not private. In his introduction and conclusion he gives these reasons:
 
-- **To answer a picture.** Much of the international press, he writes, presents Iranians as a warlike people. He wanted to show from the nation's best-known poem that love of peace has deep roots in its culture.
+- **To answer a picture.** Much of the international press, he writes, presents Iranians as a warlike people. He wanted to show from the nation's best-known poem that peacebuilding has deep roots in its culture.
 - **To help prevent war.** He writes of innocent people killed and made homeless by rulers' bad judgment and greed, and asks whether the methods people use today to prevent war can already be seen in the poem: dialogue, refusing violence, opposing one-man rule, relieving poverty, learning from history, better education.
-- **To be used.** He hoped the work would travel beyond the university, through translation and cultural exchange, and would strengthen the love of peace in society.
+- **To be used.** He hoped the work would travel beyond the university, through translation and cultural exchange, and would strengthen peacebuilding in society.
 
 He was not writing advice for quarrels at home. The first release of this skill put everyday conflict first. From version 1.1 it follows his purpose, and keeps the everyday part as a clearly marked addition.
 
@@ -29,8 +29,8 @@ His first aim is an argument about culture and literature. Present it as his arg
 
 ## What he argues
 
-- Love of peace comes before war in these stories. Fighting is what happens when the efforts to avoid it fail.
-- Ferdowsi spends many lines on the causes of wars, the talks and the grief, and often only a line or two on the combat. He condemns what war leaves behind.
+- Peacebuilding comes before war in these stories. Fighting is what happens when the efforts to avoid it fail.
+- Ferdowsi gives hundreds of couplets to the causes of wars, and often only one or two to the combat itself. When a war is over he condemns it, in his own voice and through his heroes.
 - The usual causes are greed and over-reaching, revenge, hunger for power, name and status, and fate.
 - Good government is peacemaking: sharing wealth, deciding by collective wisdom, spreading power over several centres, choosing leaders by merit, and studying how earlier rulers failed.
 - Diplomacy runs through the poem: envoys, letters, mediators such as Goudarz, treaties, political marriage.

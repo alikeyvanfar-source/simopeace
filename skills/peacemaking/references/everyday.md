@@ -256,7 +256,7 @@ If two rows fit, follow the one closest to what they asked and borrow a single t
 **Care.** Ties didn't save Siavash once a jealous courtier, Garsivaz, turned the king against him. Watch for whoever is feeding the quarrel.
 
 ### Put the armour away
-**Story.** Manuchehr told his men to take off their battle gear once the fighting was over.
+**Story.** Manuchehr told everyone to take off their battle gear once the fighting was over.
 **Today.** End the signs of war: unmute, take the post down, stop copying the manager in, say good morning.
 
 ### One rule for everyone

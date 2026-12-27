@@ -72,7 +72,7 @@ For a class, a youth group, a training day or a public debate.
 
 Good questions: Was Iraj right to go without an army? Can a promise bind you against your own ruler? Was the war of Manuchehr just, and by which test? Who in the story was never asked?
 
-A group that would rather play can use the free game Simorgh of Peace (https://alikeyvanfar-source.github.io/simorgh-of-peace/, in Farsi https://alikeyvanfar-source.github.io/simorgh-of-peace/#fa). It tells a story for each of the seven ways and stops for the player to try that way. One arch is enough for one meeting; talk about it afterwards.
+For a short start, use the story in `game-preview.md`. Stop at its question and collect as many third ways as the group can find. It comes from Simorgh of Peace, a story game about the seven ways that is still being finished. Teachers can register at https://simopeace.org/#register (in Farsi https://simopeace.org/#fa-register) to hear when it is ready.
 
 ## Telling the stories to children
 

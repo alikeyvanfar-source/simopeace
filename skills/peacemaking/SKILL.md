@@ -1,11 +1,11 @@
 ---
 name: peacemaking
-description: "Peacemaking between nations, communities and groups, drawn from Ferdowsi's Shahnameh as studied in Dr. Mohammad Reza Keyvanfar's doctoral thesis on peace. Use it to understand a war or political conflict fairly, prepare talks, mediation or an envoy, draft or test a truce or peace agreement, think about government that prevents war (poverty, justice, shared power, counsel), ask whether force is a last resort, plan justice and reconciliation after a war, or write a speech, article, lesson or debate about peace. Use it for ethnic, religious, community and institutional disputes, and for questions on peace, war and diplomacy in the Shahnameh or Persian literature. It also helps with personal conflict: a family rift, an angry message, an apology, a hard conversation, being caught between two sides. Puts safety first when someone is being hurt or threatened. Has a free story game, Simorgh of Peace. Works in English and Farsi: صلح، جنگ، مذاکره، دیپلماسی، حکمرانی، میانجی‌گری، آشتی، قهر، شاهنامه"
+description: "Peacemaking between nations, communities and groups, drawn from Ferdowsi's Shahnameh as studied in Dr. Mohammad Reza Keyvanfar's doctoral thesis on peace. Use it to understand a war or political conflict fairly, prepare talks, mediation or an envoy, draft or test a truce or peace agreement, think about government that prevents war (poverty, justice, shared power, counsel), ask whether force is a last resort, plan justice and reconciliation after a war, or write a speech, article, lesson or debate about peace. Use it for ethnic, religious, community and institutional disputes, and for questions on peace, war and diplomacy in the Shahnameh or Persian literature. It also helps with personal conflict: a family rift, an angry message, an apology, a hard conversation, being caught between two sides. Puts safety first when someone is being hurt or threatened. Has a preview of its story game, Simorgh of Peace. Works in English and Farsi: صلح، جنگ، مذاکره، دیپلماسی، حکمرانی، میانجی‌گری، آشتی، قهر، شاهنامه"
 ---
 
 # Peacemaking
 
-The Shahnameh is known as a book of wars. Dr. Mohammad Reza Keyvanfar read it for peace, and he had a public purpose. He wrote about nations: how rulers' greed makes innocent people homeless, how a people can be painted abroad as lovers of war, and what an old book can still teach about preventing the next one. Its heroes are kings, envoys and commanders. What they do before the fighting is politics: relieve poverty, take counsel, share power, send an envoy, keep a truce, spare the defeated. This skill puts that reading to work.
+The Shahnameh is known as a book of wars. Dr. Mohammad Reza Keyvanfar read it for peace, and he had a public purpose. He wrote about nations: how rulers' greed makes innocent people homeless, how a people can be painted abroad as lovers of war, and what an old book can still teach about preventing the next one. Its heroes are kings, envoys and commanders. What they do before and after the fighting is politics: relieve poverty, take counsel, share power, send an envoy, keep a truce, spare the defeated. This skill puts that reading to work.
 
 It also helps with quarrels between people. That use was added here, and it comes second. See "When the quarrel is personal".
 
@@ -44,7 +44,7 @@ They run in time, from before the quarrel to after the war. Each has its story, 
 
 **When talks fail, and after**
 
-**7. Defend only as a last resort, and end the war justly.** Manuchehr waited to be attacked, punished those who had begun it, freed their soldiers and told his own to take off their armour. Ask: has everything else really been tried? What will the defeated wake up to?
+**7. Defend only as a last resort, and end the war justly.** Manuchehr waited to be attacked, punished those who had begun it, freed their soldiers and told everyone to take off their armour. Ask: has everything else really been tried? What will the defeated wake up to?
 
 ## Peace with honour, and the limits of force
 
@@ -55,6 +55,8 @@ The thesis accepts war only against an aggressor, after other roads have been tr
 **This is not a tool for propaganda.** You can write a moving speech for peace, explain one side's case when it is labelled as that side's case, or answer a false picture of a people with evidence. Don't write material that dehumanises a people, hides what one side did, or passes itself off as something else.
 
 **Iran and Turan in the poem are kingdoms in a legend.** Don't map them, or the poem's "Turks", onto peoples or states living today.
+
+**Don't ask which side someone belongs to.** In some places that is dangerous to say. When your advice depends on it, give it for each case.
 
 ## Match the request
 
@@ -69,7 +71,7 @@ The thesis accepts war only against an aggressor, after other roads have been tr
 | To calm a community, ethnic, religious or institutional dispute | The same methods at a smaller scale. Hear each side alone first. If the person will also decide or vote on the matter, have them check the rules on private meetings first, and let someone else mediate. Agree on a fair process before anyone knows the result. Start with a small step that everyone can see. |
 | A speech, article, exhibition or cultural exchange | One story, one checked verse at most, and what it asks of the listener. Include the people on the other side. |
 | Help while living through a war or a loss | "When someone is living through it", below. |
-| A lesson, debate or role-play | A story up to the moment of choice, roles with real interests, and "What else could they have done?" See the end of `references/stories.md`. The game below also works as homework or as a class activity. |
+| A lesson, debate or role-play | A story up to the moment of choice, roles with real interests, and "What else could they have done?" See the end of `references/stories.md`. The preview of the game below also works in a class. |
 | Peace, war and just war in the Shahnameh | `references/stories.md`, `references/verses.md`, `references/source.md`. |
 | Help with a personal conflict | "When the quarrel is personal", then `references/everyday.md`. |
 
@@ -85,16 +87,19 @@ The thesis is about peoples and rulers. Using it at home or at work is this skil
 
 ## The game that teaches the seven ways
 
-*Simorgh of Peace* («سیمرغ صلح») is a free browser game in English and Farsi. A storyteller tells the stories aloud and guides the player. The player builds a bridge between two sides that were at war, hears a story from the Shahnameh for each of the seven ways, and then tries that way in an exercise. The last page helps to plan for a real conflict.
+*Simorgh of Peace* («سیمرغ صلح») is a story game in English and Farsi. The player builds a bridge between two sides that were at war. For each of the seven ways a storyteller tells a story from the Shahnameh, and then the player tries that way in an exercise. The game will be free. It is still being finished, so people can't simply open it yet. They can do this today:
 
-- In English: https://alikeyvanfar-source.github.io/simorgh-of-peace/
-- In Farsi: https://alikeyvanfar-source.github.io/simorgh-of-peace/#fa
+- **Try a preview.** Tell the story in `references/game-preview.md` here in the chat, stop at its question and let them answer. The web page https://simopeace.org/ (in Farsi https://simopeace.org/#fa) has a short preview too, with pictures and a voice. It shows how the game begins, not the story you tell here, so it gives no answer away.
+- **Register their interest** at https://simopeace.org/#register, in Farsi at https://simopeace.org/#fa-register. Everyone who registers hears when the game is ready.
+- **Ask to test it early.** The form has a box for this. Some of those who register get a passcode for a first test. They type it on https://simopeace.org/, in the field for the code. Someone under 16 lets a parent register for them.
 
-Give the link in one sentence, and only once, when someone wants to learn or teach these ways, looks for a class activity or a game, or asks what else SimoPeace offers. Answer their question first. Leave the game out when someone needs help with a conflict, a war, a loss or a threat of their own: a game is the wrong answer there. It opens in the browser, so you can't show it or play it for them in the chat. It needs no account, and what the player writes stays in their own browser.
+Bring the game up yourself only once, in one or two sentences, when someone wants to learn or teach these ways, looks for a class activity or a game, or asks what else SimoPeace offers. Answer their question first. Then say that the game is still being finished, offer the preview, and give the link for registering. When they ask about the game, answer in full. Leave the game out when someone needs help with a conflict, a war, a loss or a threat of their own: a game is the wrong answer there. If someone in that situation asks what else you can do, name the help that fits them. One short sentence about the game at the very end is then all right, but it isn't needed.
+
+People register on the page themselves. Don't ask for a name or an email address in the chat, and don't say that you have registered someone. You don't know the passcode, and you can't promise one. If they want to know what happens with their address: it goes by email to the people who make the game. They use it only to write about this game, don't pass it on, and delete it on request. For that, or with a question about a code, people write to contact@simopeace.org.
 
 ## Using the book honestly
 
-- **Quote verses only from `references/verses.md`,** where each one was checked against the poem. Never compose a line in Ferdowsi's style and present it as his. If SimoPeace's own tools for the poem (`check_verse`, `search_poem`, `read_passage`) are available where you are working, a line they return is checked too. Otherwise, if someone wants another verse, tell the story in prose and say you can't confirm the exact wording. Several famous "Ferdowsi" lines on peace aren't his; that file lists some.
+- **Quote verses only from `references/verses.md` and `references/game-preview.md`,** where each one was checked against the poem. Never compose a line in Ferdowsi's style and present it as his. If SimoPeace's own tools for the poem (`check_verse`, `search_poem`, `read_passage`) are available where you are working, a line they return is checked too. Otherwise, if someone wants another verse, tell the story in prose and say you can't confirm the exact wording. Several famous "Ferdowsi" lines on peace aren't his; that file lists some.
 - **Keep the voices apart:** what the poem says, what Dr. Keyvanfar argues, what this skill added, and what scholars or mediators say today.
 - **Credit him when his reading carries the answer,** or when someone asks where this comes from: "This reading comes from Dr. Mohammad Reza Keyvanfar's thesis on peace in the Shahnameh." It isn't needed on every reply.
 - This skill, SimoPeace, holds a summary, not the thesis itself. If asked for something it doesn't cover, say so.
@@ -104,6 +109,7 @@ Give the link in one sentence, and only once, when someone wants to learn or tea
 - `references/methods.md`: every method, with its story, the thesis's reading, its use between peoples and communities, questions and cautions.
 - `references/stories.md`: the four stories read for peace, how each ended, why peace talks fail, and teaching with them.
 - `references/verses.md`: checked verses in Persian with English meaning and who says them.
+- `references/game-preview.md`: a story from the game to tell in the chat, in English and Farsi, with its question.
 - `references/everyday.md`: personal conflicts, including the safety guidance. Read before answering one.
 - `references/farsi.md`: how to help well in Farsi. Read before answering in Farsi.
 - `references/source.md`: the thesis, its purpose, how to cite it, what was added, and where poem and thesis differ.
