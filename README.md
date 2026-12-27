@@ -36,11 +36,11 @@ It also helps with personal conflict:
 
 **[Simorgh of Peace](https://simopeace.org/)** · **[سیمرغ صلح](https://simopeace.org/#fa)**
 
-A story game that teaches the same seven ways of making peace, in English and Persian. You build a bridge between two sides that were at war. For each of its seven arches, a storyteller tells you a story from the *Shahnameh*, and then you try that way yourself. The game is still being finished.
+A story game that teaches the same seven ways of making peace, in English and Persian. You build a bridge between two sides that were at war. For each of its seven arches, a storyteller tells you a story from the *Shahnameh*, and then you try that way yourself. The game isn't finished yet.
 
 - **Watch a preview** on its page, or ask SimoPeace: "Show me a preview of the game."
-- **[Register your interest](https://simopeace.org/#register)** ([in Persian](https://simopeace.org/#fa-register)), and you will hear when the game is ready.
-- **Test it early.** Some of those who register get a passcode for a first test.
+- **[Register](https://simopeace.org/#register)** ([in Persian](https://simopeace.org/#fa-register)), and you will hear when the game is ready.
+- **Some of the people who register** get a code to try the game early.
 
 ## What it won't do
 
