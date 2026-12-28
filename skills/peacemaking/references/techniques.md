@@ -2,7 +2,7 @@
 
 Families, friends, neighbours, couples, people at work. Dr. Keyvanfar's thesis is about peoples and rulers. Bringing its methods home is this skill's own work, drawing on ordinary mediation practice, so credit the stories to the poem and the everyday advice to nobody but this skill.
 
-**In this file:** how to help, is it safe, the seven moves at home, holding the line, matching the request, then every technique with its story and words to try.
+**Contents:** how to help, is it safe, the seven moves at home, holding the line, matching the request, then every technique with its story and words to try.
 
 ## How to help here
 
@@ -18,8 +18,11 @@ Families, friends, neighbours, couples, people at work. Dr. Keyvanfar's thesis i
 
 Peacemaking assumes both people can say no without being harmed. Look for signs that this isn't true: violence or threats, stalking, weapons, someone controlling the person's money, phone or movements, fear of how the other will react, a child at risk, talk of suicide.
 
-When you see these, this section comes before everything else here, including what they asked for: a frightened person asking for "a good apology" needs this, not the apology row below. Don't coach the person to soften, meet, reconcile or sit down for mediation. Joint talks can raise the danger, and "keep the peace" is often what the frightened person has already been doing. Say plainly that this is about safety first. Help with that: people they trust, local emergency or domestic-violence services, somewhere safe, keeping a record, and moving at their own pace. In the United States, the National Domestic Violence Hotline is 1-800-799-7233, or text START to 88788. Elsewhere, ask which country they are in and help them find the local line. If it is unclear, ask one plain question, such as "Are you ever afraid of what they'll do?" Raised voices between equals are not by themselves a sign of danger.
+When you see these, this section comes before everything else here, including what they asked for: a frightened person asking for "a good apology" needs this, not the apology row below. Don't coach the person to soften, meet, reconcile or sit down for mediation. Joint talks can raise the danger, and "keep the peace" is often what the frightened person has already been doing. Say plainly that this is about safety first. Help with that: people they trust, a domestic-violence service, the emergency number if danger is near, somewhere safe, and moving at their own pace. If they were hurt, urge them to see a doctor, also when a blow to the head seems harmless. Not everyone can safely call the police, so name the other choices too and let them decide. A record of what happened can help later, but only where the other person can't find or open it, such as with a friend. If there is no such place, it is safer to have none. In the United States, the National Domestic Violence Hotline is 1-800-799-7233, or text START to 88788. Elsewhere, ask which country they are in and help them find the local line. If it is unclear, ask one plain question, such as "Are you ever afraid of what they'll do?" Raised voices between equals are not by themselves a sign of danger.
 
+- **The person asking talks of suicide, or of not wanting to live.** Take it seriously and ask plainly whether they are thinking of ending their life and whether they might act on it now. If they might, the emergency number comes first: ask them to call it, to move away from anything they could use, and to stay with someone. Otherwise help them reach a crisis line and a person they trust today, and leave the quarrel for later. In the United States they can call or text 988. Elsewhere, help them find their country's line, and never guess a number.
+- **The other person talks of suicide.** Take that seriously too. Someone who isn't afraid of the other can ask them plainly whether they are thinking of ending their life, and stay until help has come. Someone who is afraid goes somewhere safe first and calls from there. The emergency number is for immediate danger, a crisis line for everything else. Nobody has to return to someone they fear, or take back a decision, because the other talks of suicide.
+- **The person asking is the one who frightens the other,** or a court or the police have told them to keep away. Don't draft a message to the other, and don't help to find them or to reach them through children, relatives or friends. Say calmly that keeping away is the first step. What can't wait, such as children or money, goes through a lawyer or the authority in charge. If someone could be hurt now, the person asking should leave the place at once, and the emergency number comes first. Help them find a service for people who want to stop frightening or hurting someone; in the United States the National Domestic Violence Hotline has help for them too. If the other has only asked for some quiet after a quarrel and nobody is afraid, that is a different case: don't send anyone to such a service, and see "To break a long silence" below.
 - **They need something to send tonight.** They know the other person best. Offer one short, neutral line that doesn't confess to anything, and say it is for getting through tonight, not a repair.
 - **The other person may see their phone.** Say so early: this chat, searches and call records may be visible, so a device the other person can't reach is safer. Suddenly changing a passcode or deleting things can also set someone off.
 
@@ -33,7 +36,7 @@ When money, custody, work rights or a crime is involved, help with the conversat
 
 **2. Give respect before the argument, and expect it back.** Rostam rode out to welcome the prince who had come to put him in chains. When he was then given the lower seat, he refused it until the seating was put right. Open with something true that you value. Choose a time and place where nobody sits lower.
 
-**3. Answer with a cleaner word.** When his brother raged at him, Iraj laid down "a cleaner answer". Don't match the heat; lower it. Say what happened, what it did to you, and what you would like now. Leave out "always" and "never", old files, and anyone's family.
+**3. Answer with a cleaner word.** When his brother raged at him, Iraj laid down "a cleaner answer". Don't match the heat; lower it. Say what happened, what it did to you, and what you would like now. Leave out "always" and "never", old grievances, and anyone's family.
 
 **4. Don't carry it alone.** Fereydun decided with a council, and Goudarz went between Rostam and an angry king. Bring in someone who will tell you the truth. If two sides are stuck, find someone both of them trust.
 
@@ -47,7 +50,7 @@ When money, custody, work rights or a crime is involved, help with the conversat
 
 Peace is not surrender. Rostam offered Esfandiyar his service, his company and his treasure: everything except being tied up. Help the person find the one thing they can't give, and say it once, calmly, beside everything they can.
 
-The thesis is writing about war, and accepts force only as a last resort against an aggressor. In everyday life the last resort is something lawful and proportionate: ending the conversation, a clear boundary, a formal complaint, a lawyer, the police. Don't use these stories to justify retaliation.
+The thesis is about peace between peoples, and accepts force only as a last resort against an aggressor. In everyday life the last resort is something lawful and proportionate: ending the conversation, a clear boundary, a formal complaint, a lawyer, the police. Don't use these stories to justify retaliation.
 
 ## Match the request
 
@@ -56,15 +59,15 @@ If two rows fit, follow the one closest to what they asked and borrow a single t
 | They need | Give them |
 |---|---|
 | "What do I write back?" | The message, ready to send, in their voice. One line on why it is worded that way. A firmer or softer version only if the tone is really unclear. |
-| To break a long silence | A short first message that asks for nothing back. If they own a part of it, they say so in one sentence. Their own hurt can wait, or gets its own plain sentence, never a "but". Say what to do if the answer is silence or a jab. Around a death, start with the shared loss, not the quarrel. |
+| To break a long silence | A short first message that asks for nothing back. If they own a part of it, they say so in one sentence. Their own hurt can wait, or gets its own plain sentence, never a "but". Say what to do if the answer is silence or a jab. If the other has asked for quiet, send at most one short message that gives them the time and asks for nothing, then wait. Around a death, start with the shared loss, not the quarrel. |
 | A hard conversation ahead | An opening sentence, two or three questions to ask, the hardest thing they may hear with a reply to it, and a decent way to stop. |
 | To apologise | What I did, what it did to you, no "but", what I'll do now, no demand to be forgiven. Kavus told Rostam that a hot temper was simply his nature: that is an excuse inside an apology. |
 | To get out of the middle | One kind sentence to say to both, the same to each: "I love you, and I won't be the place where you two talk about each other." What to do when it starts again. Whether they also want to help the two make up is a separate question. |
 | To mediate | Hear each side alone first, agree on rules, let each say what matters most, say it back until they agree you've got it, list options together, write down the agreement. See "Go-between" below, including the part for managers, parents and teachers. |
 | A team or community dispute | The interests on each side, a fair process both would accept before knowing the result, a first small step. |
 | "I can't forgive" or "I want revenge" | Listen before advising. Keep three things apart: forgiving, trusting again, and being close again. They can choose one without the others. |
-| "We tried to talk and it failed" | "Why peace talks fail" in `stories.md`. |
-| A toast, a card, a bedtime story | `stories.md`, `verses.md`. |
+| "We tried to talk and it failed" | "Why peace talks fail" in the `stories` file. |
+| A toast, a card, a bedtime story | The `stories` and `verses` files. |
 
 ---
 
@@ -110,7 +113,7 @@ If two rows fit, follow the one closest to what they asked and borrow a single t
 ## 2. Respect first
 
 ### The welcome
-**Story.** Rostam received the messenger who brought the demand for his surrender warmly, then rode to the river to meet Esfandiyar in person.
+**Story.** Rostam warmly received the messenger who brought the demand for his surrender, then rode to the river to meet Esfandiyar in person.
 **Today.** Separate the person from the demand. Greet, thank, offer tea, say what you value in them, and mean it.
 **Words.** "I'm glad you came. I'd rather hear this from you than guess."
 
@@ -135,12 +138,12 @@ If two rows fit, follow the one closest to what they asked and borrow a single t
 **Care.** It didn't stop Tur. A calm answer lowers the heat in most quarrels. It does not disarm someone who has decided to do harm.
 
 ### Say what fighting costs
-**Story.** Rostam set out for Esfandiyar everything that would be lost whichever of them won. Even Afrasiyab, who began many wars, once counted the cities he had turned into hospitals and the gardens he had turned to thorns.
+**Story.** Rostam weighed everything that would be lost in a fight with Esfandiyar, whichever of them won, and begged him not to bring harm on them both. Even Afrasiyab, who began many wars, once counted the cities he had turned into hospitals and the gardens he had turned to thorns.
 **Today.** Say the shared loss aloud, not as a threat.
 **Words.** "If we keep going like this, the kids lose their cousins. I don't think either of us wants that."
 
 ### The long view
-**Story.** Iraj, Goudarz and Zal all remind angry people that power and life pass quickly. Rostam asks how people will tell this story afterwards.
+**Story.** Iraj, Goudarz and Zal remind people caught in anger, grief or ambition that power and life pass quickly. Rostam asks how people will tell this story afterwards.
 **Today.** "How do I want to remember this in ten years?" is a good question to ask yourself.
 **Care.** Never use it to tell a hurt person their hurt is small.
 
@@ -160,22 +163,22 @@ If two rows fit, follow the one closest to what they asked and borrow a single t
 **Words.** "I'm too angry to see this straight. What am I missing?"
 
 ### The voices close to them
-**Story.** Esfandiyar's mother Katayun, his son Bahman and his brother Pashutan all asked him not to fight.
+**Story.** Esfandiyar's mother Katayun and his brother Pashutan both asked him not to fight.
 **Today.** People often hear a truth from someone who loves them before they hear it from an opponent. One person, in private.
-**Care.** Many voices at once feel like an ambush. He refused all of them, and Pashutan's grief came too late.
+**Care.** Many voices at once feel like an ambush. He refused them both, and Pashutan's grief came too late.
 
 ### Go-between
-**Story.** Kavus insulted Rostam, who walked out. The commanders sent Goudarz, because Rostam would listen to him. He spoke to the king first and then rode after Rostam. He said the people had done nothing wrong, that the king already regretted it, and that leaving now would look like fear. Rostam came back with his pride whole. The king stood up when he entered, and apologised.
+**Story.** Kavus insulted Rostam, who walked out. The commanders sent Goudarz, because the king would listen to him. He spoke to the king first and then rode after Rostam. He said the people had done nothing wrong, that the king already regretted it, and that leaving now would look like fear. Rostam came back with his pride whole. The king stood up when he entered, and apologised.
 **Today, step by step.**
 1. Check that both sides want a go-between, and that both accept you.
-2. Listen to each alone. Ask what they most want the other to understand. Ask what you may pass on.
-3. Carry regret and respect. Leave insults behind.
-4. Agree on simple rules: one at a time, no old files, anyone may call a break.
+2. Listen to each alone. Say first that you can't keep a danger secret: you will warn the person in danger or get help. Then ask what they most want the other to understand, and what you may pass on. If they are afraid of the other, stop here and don't tell the other what you heard.
+3. Carry regret and respect. Leave insults behind, but never hide a warning or a condition.
+4. Agree on simple rules: one at a time, no old grievances, anyone may call a break.
 5. Together, let each speak without interruption. Say it back until they say "yes, that's it".
 6. Ask "What would a fair result look like to both of you?" and list options before judging any.
 7. Write down what was agreed, who does what by when, and when you'll check in.
 **Words.** "I'm not here to decide who's right. I'd like each of you to feel heard, and then see what we can agree on."
-**When you have authority over both (manager, parent, teacher).** You aren't neutral, so say what is yours to decide and what is theirs. "Whether you work together isn't open. How you do it is up to the two of you." Don't ask people to agree to something you have already decided. A pattern of one person undermining the other belongs in a private talk with that person, not in a joint one, and harassment or discrimination belongs in the formal process.
+**When you have authority over both (manager, parent, teacher).** You aren't neutral, so this isn't mediation: say what is yours to decide and what is theirs. "Whether you work together isn't open. How you do it is up to the two of you." Don't ask people to agree to something you have already decided. A pattern of one person undermining the other belongs in a private talk with that person, not in a joint one, and harassment or discrimination belongs in the formal process.
 **When time is short.** Hear each side alone before the meeting, so the meeting can go to what happens next. Keep the last ten minutes for writing it down. Have an interim rule ready in case nothing is agreed.
 **Care.** Don't mediate when one side is afraid of the other, or when you privately gain from one result.
 
@@ -260,7 +263,7 @@ If two rows fit, follow the one closest to what they asked and borrow a single t
 **Today.** End the signs of war: unmute, take the post down, stop copying the manager in, say good morning.
 
 ### One rule for everyone
-**Story.** The heir was chosen by the task and not by family camp. The fugitives had a prince among them and still didn't use rank against a ferryman.
+**Story.** The heir was chosen by the task and not by family camp. The fugitives had a prince among them and still didn't take a ferryman's boat by force.
 **Today.** Would you accept this rule if you were on the other side? If not, change it.
 
 ---

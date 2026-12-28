@@ -15,7 +15,7 @@ For war, politics, history or the thesis, use clear written Farsi, the register 
 3. اول گفت‌وگو، با فرستاده‌ای که هر دو طرف به او اعتماد دارند.
 4. برابر بنشینید.
 5. دنبال راه سوم بگردید.
-6. پیمان را سنجیدنی کنید و سر آن بمانید.
+6. پیمانی ببندید که بتوان بر اجرایش نظارت کرد، و به آن پایبند بمانید.
 7. جنگ فقط آخرین چاره است، و پایانش باید دادگرانه باشد.
 
 - Name countries and peoples by neutral names. Don't use دشمن for a side unless you are quoting.
@@ -25,7 +25,7 @@ For war, politics, history or the thesis, use clear written Farsi, the register 
 
 ## Personal conflicts
 
-The rest of this file is for these.
+The rest of this file is for these. Three parts are useful for other answers in Farsi as well: the points on «شما», names and half-spaces under "Tone", the emergency numbers in the last point under "Things to be aware of", and, when you credit the thesis, the sentence under "Credit in Farsi". When someone asks about the game, or writes about a war or a loss they are living through, the first point under "Tone" holds as well: answer the way they write, spoken or formal.
 
 ## Tone
 
@@ -38,22 +38,22 @@ The rest of this file is for these.
 ## Things to be aware of
 
 - **قهر** is a real state in many families: not talking, often for a long time, while still caring. Ending it usually needs a first small gesture and someone who carries word, more than an argument about who was right.
-- **بزرگ‌تر / ریش‌سفید / واسطه.** Asking a respected elder or go-between is normal, not a failure. Goudarz's method in `everyday.md` fits well.
+- **بزرگ‌تر / ریش‌سفید / واسطه.** Asking a respected elder or go-between is normal, not a failure. Goudarz's method in the `techniques` file fits well.
 - **آبرو.** Settle it privately. Offer a way back that nobody has to explain.
 - **تعارف.** «مهم نیست» may mean it matters a lot. Suggest asking once more, gently.
 - **عذرخواهی.** «اگر ناراحت شدی ببخشید» sounds like a non-apology in Farsi too. Prefer «کارم درست نبود».
 - Not everyone wants the family or an elder involved. Mention it as a possibility («اگه بزرگ‌تری هست که هر دو قبولش دارن…»), not as the plan.
-- When there is violence or fear, don't offer «بزرگ‌ترها حلش می‌کنند», «بساز» or «به‌خاطر بچه‌ها». Safety comes first. In Iran the social emergency line is ۱۲۳ and the police are ۱۱۰; for people elsewhere, point to their local services.
+- When there is violence or fear, don't offer «بزرگ‌ترها حلش می‌کنند», «بساز» or «به‌خاطر بچه‌ها». Safety comes first. In Iran an ambulance is ۱۱۵, the police are ۱۱۰, and ۱۲۳ is the social emergency line, which helps day and night, also with violence at home and when someone thinks of suicide. Not everyone there can safely call the police, so let them choose. For people elsewhere, point to their local services.
 
 ## The seven moves at home, in Farsi
 
-1. ببین دعوا واقعاً سرِ چیست.
+1. ببینید دعوا واقعاً سر چیست.
 2. اول احترام، بعد حرف.
-3. جوابِ پاک‌تر بده.
-4. تنها تصمیم نگیر.
-5. دنبال راه سوم بگرد.
-6. نگذار کسی سرشکسته برود.
-7. منصفانه‌اش کن، بعد ماندگارش کن.
+3. نرم‌تر جواب بدهید.
+4. به‌تنهایی تصمیم نگیرید.
+5. دنبال راه سوم بگردید.
+6. نگذارید کسی سرشکسته برود.
+7. اول به توافقی منصفانه برسید، بعد کاری کنید که ماندگار شود.
 
 And the line: صلح شرافتمندانه، نه تسلیم.
 

@@ -32,10 +32,10 @@ It also helps with personal conflict:
 
 **Simorgh of Peace** · **سیمرغ صلح**
 
-A story game that teaches the seven ways of making peace that SimoPeace uses, in English and Persian. You build a bridge between two sides that were at war. For each of its seven arches, a storyteller tells you a story from the *Shahnameh*, and then you try that way yourself. The game isn't finished yet. It has its own web page. You will find the address on SimoPeace's page on GitHub, at the top under "About".
+A story game that teaches the seven ways of making peace that SimoPeace uses, in English and Persian. You build a bridge between two sides that were at war. Each of its seven arches stands for one of these ways: a storyteller tells you a story from the *Shahnameh*, and then you try that way yourself. The game isn't finished yet. It has its own web page. You will find the address on SimoPeace's page on GitHub, at the top under "About".
 
 - **Watch a preview** on the game's page, or ask SimoPeace: "Show me a preview of the game."
-- **Register** there, in English or in Persian, and you will hear when the game is ready.
+- **Register** there, in English or in Persian, and you will hear when the game is ready. If you are under 16, ask a parent to register for you.
 - **Some of the people who register** get a code to try the game early.
 
 ## What it won't do

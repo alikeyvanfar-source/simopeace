@@ -1,8 +1,8 @@
 # Checked verses
 
-**In this file:** truces and rulers, a celebration, the wish for peace, calming someone, fairness and dignity, after the fight, what war costs, how to live, famous lines that aren't in the poem.
+**Contents:** truces and rulers, a celebration, the wish for peace, calming someone, fairness and dignity, after the fight, what war costs, how to live, famous lines that aren't in the text used here.
 
-Each couplet below was compared with a digital text of the Shahnameh based on the Moscow edition. Other editions differ in small ways, so say "in the Moscow edition" if someone needs a scholarly citation. The English is a plain-sense translation made for this skill.
+Each couplet below was compared with a digital text of the Shahnameh based on the Moscow edition. Other editions differ in small ways, so if someone needs a scholarly citation, say "in a digital text based on the Moscow edition" and advise them to check the printed one. The English is a plain-sense translation made for this skill.
 
 The poem's own word for peace is آشتی. The word صلح doesn't occur anywhere in the text used here, so a "Ferdowsi" line that contains صلح needs checking.
 
@@ -19,13 +19,13 @@ The poem often calls the people of Turan "Turks". That is a name inside a legend
 > و دیگر که پیمان شکستن ز شاه
 > نباشد پسندیدهٔ نیک‌خواه
 
-When someone seeks peace and good company, it isn't right to march to battle against him. And no one who wishes well approves of a king who breaks a treaty. (کاشتی is که آشتی.) The king was furious and sent Rostam away. The second couplet opens with "and another thing", so if you quote it alone, say that it comes in the middle of his argument.
+When someone seeks peace and good company, it isn't right to march to battle against him. And no one who wishes well approves of a king who breaks a treaty. (کاشتی is که آشتی.) The king was furious and put Tus in command instead, and Rostam walked out in anger. The second couplet opens with "and another thing", so if you quote it alone, say that it comes in the middle of his argument.
 
-**Siavash, in his letter to his father about the truce he made**
+**Siavash, in his farewell letter to his father, after the king had rejected the truce**
 > دو کشور بدین آشتی شاد گشت
 > دل شاه چون تیغ پولاد گشت
 
-Two countries were gladdened by this peace; the king's heart became like a blade of steel.
+Two countries were gladdened by this peace, but the king's heart became like a blade of steel. The king is his father Kavus, who didn't want this peace.
 
 **Fereydun, explaining how he decided**
 > یکی انجمن کردم از بخردان
@@ -41,13 +41,15 @@ I gathered an assembly of the wise, readers of the stars and priests as well. A 
 > جهان را دل از آشتی کور بود
 
 > به تو رام گردد زمانه کنون
-> برآساید از جنگ و ز جوش خون
+> برآساید از جنگ وز جوش خون
 
 Two countries were full of turmoil from end to end, and the heart of the world was blind to peace. Now through you the times will grow gentle, and rest from war and the boiling of blood. He meant it that day. Later he had Siavash killed, so say so if you use it.
 
 ## For a celebration, a toast or a card
 
-Most peace verses in the poem are spoken on a battlefield. This passage isn't, so it suits a happy day. If they want "peace is better than war" in so many words, use Kolahur's line below and tell them where it comes from.
+Many peace verses in the poem are spoken in the middle of a war. This passage isn't, so it suits a happy day. If they want "peace is better than war" in so many words, use Kolahur's line below and tell them where it comes from.
+
+Many people know a similar couplet, «بیا تا جهان را به بد نسپریم». See "Famous lines that aren't in the text used here".
 
 **The narrator, closing the story of King Ardashir**
 > بیا تا همه دست نیکی بریم
@@ -64,7 +66,7 @@ Come, let us all reach our hands to goodness, and not give this passing world ov
 > ترا آشتی بهتر آید ز جنگ
 > فراخی مکن بر دل خویش تنگ
 
-Peace will serve you better than war; don't make a wide place narrow for your own heart. This is the poem's plain "peace is better than war", and it can be quoted whole. Say who speaks, though: Kolahur had just tried to crush Rostam's hand in a handshake, and lost, and he goes on to advise giving in and paying tribute. The king didn't listen.
+Peace will serve you better than war; don't make a wide place narrow for your own heart. This is a plain "peace is better than war", and it can be quoted whole. Say who speaks, though: Kolahur had just tried to crush Rostam's hand in a handshake, and lost, and he goes on to advise giving in and paying tribute. The king didn't listen.
 
 **Sohrab to Rostam, asking him to stop the duel**
 > ز کف بفگن این گرز و شمشیر کین
@@ -105,7 +107,7 @@ Don't, my prince, don't act from youth; don't take such pleasure in disaster.
 
 **Rostam's reply to Esfandiyar's messenger**
 > هر آنکس که دارد روانش خرد
-> سر مایه کارها بنگرد
+> سر مایهٔ کارها بنگرد
 
 Whoever has wisdom in the soul looks to the root of things.
 
@@ -149,7 +151,7 @@ Apart from the chains, you may ask anything of me, for you are a king and a wors
 > نباید که باشید با ساز جنگ
 > نه زین گونه جوید کسی نام و ننگ
 
-You must not stay armed for war; this is not how anyone should look for name and honour. He then sent soldiers and craftsmen each back to their own work.
+You must not stay armed for war; this is not how anyone should look for name and honour. He then sent soldiers and craftsmen back, each to their own work.
 
 **The defeated soldiers to Manuchehr**
 > سپاهی بدین رزمگاه آمدیم
@@ -172,7 +174,7 @@ Now is the day of justice; injustice is gone, and heads are free from the fear o
 
 From now on do not shed blood for nothing, for the fortune of the cruel has been overturned.
 
-**Rostam to the Iranians, after killing his son**
+**Rostam to the Iranians, after fatally wounding his son**
 > شما جنگ ترکان مجویید کس
 > همین بد که من کردم امروز بس
 
@@ -225,5 +227,7 @@ Strive in this world so that, when you pass on, you carry goodness with you in t
 People often quote these as Ferdowsi's words on peace or country. Enjoy them with the person, and tell them what is known.
 
 - **«اگر پیل‌زوری و گر شیرچنگ / به نزدیک من صلح بهتر که جنگ»** (strong as an elephant or clawed like a lion, to me peace is better than war). This is by Saadi, in the first chapter of the *Bustan*. It is a fine line on peace; credit it to him.
+- **«بنی آدم اعضای یکدیگرند»** (human beings are members of one another). This is by Saadi too, in the first chapter of the *Golestan*. Most Persian speakers know it as Saadi's, so this mistake is rarer.
+- **«بیا تا جهان را به بد نسپریم / به کوشش همه دست نیکی بریم»** (come, let us not give the world over to evil; let us all strive and reach our hands to goodness). It isn't in the text used here. Some other editions, such as Jules Mohl's, have it at the end of the story of Zahhak. The couplet from the story of King Ardashir, under "For a celebration, a toast or a card", says nearly the same.
 - **«چو ایران نباشد تن من مباد»** (if there is no Iran, let me not be). It isn't found in this well-known form. In the story of Sohrab the captive Hajir thinks «نباشد به ایران تن من مباد», and he is speaking of Goudarz and his seventy sons: if they were no longer in Iran, let me not live either.
-- **«میازار موری که دانه‌کش است»** (don't hurt an ant that carries a grain) and **«فریدون فرخ فرشته نبود»** (blessed Fereydun was no angel). Neither was found. Saadi quotes the first in the *Bustan* as Ferdowsi's own. Their place and wording vary between editions.
+- **«میازار موری که دانه‌کش است»** (don't hurt an ant that carries a grain) and **«فریدون فرخ فرشته نبود»** (blessed Fereydun was no angel). Neither was found. Saadi quotes the first in the *Bustan* as Ferdowsi's own, and Mohl's edition has the second at the end of the story of Zahhak. Their place and wording vary between editions.
