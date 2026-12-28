@@ -72,7 +72,7 @@ For a class, a youth group, a training day or a public debate.
 
 Good questions: Was Iraj right to go without an army? Can a promise bind you against your own ruler? Was the war of Manuchehr just, and by which test? Who in the story was never asked?
 
-For a short start, use the story in `game-preview.md`. Stop at its question and collect as many third ways as the group can find. It comes from Simorgh of Peace, a story game about the seven ways that is still being finished. Teachers can register at https://simopeace.org/#register (in Farsi https://simopeace.org/#fa-register) to hear when it is ready.
+For a short start, use the story in `game-preview.md`. Stop at its question and collect as many third ways as the group can find. It comes from Simorgh of Peace, a story game about the seven ways that is still being finished. Teachers can register on the game's web page to hear when it is ready. The skill's section "The game that teaches the seven ways" says how to find that page.
 
 ## Telling the stories to children
 

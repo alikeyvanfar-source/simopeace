@@ -10,13 +10,9 @@ Ferdowsi's *Shahnameh*, the Persian Book of Kings, is famous for its wars. Dr. M
 
 This plugin turns his reading into practical help, and is offered in his memory. You don't need to know the book. If you love it, you can also explore its stories, with verses in Persian and English that were each checked against the poem.
 
-## Install
+## Add it to Claude
 
-In Claude Code, type:
-
-```
-/plugin install simopeace --marketplace alikeyvanfar-source/simopeace
-```
+Open the plugin directory in Claude, search for SimoPeace and add it.
 
 ## Try asking
 
@@ -34,12 +30,12 @@ It also helps with personal conflict:
 
 ## The game
 
-**[Simorgh of Peace](https://simopeace.org/)** · **[سیمرغ صلح](https://simopeace.org/#fa)**
+**Simorgh of Peace** · **سیمرغ صلح**
 
-A story game that teaches the same seven ways of making peace, in English and Persian. You build a bridge between two sides that were at war. For each of its seven arches, a storyteller tells you a story from the *Shahnameh*, and then you try that way yourself. The game isn't finished yet.
+A story game that teaches the seven ways of making peace that SimoPeace uses, in English and Persian. You build a bridge between two sides that were at war. For each of its seven arches, a storyteller tells you a story from the *Shahnameh*, and then you try that way yourself. The game isn't finished yet. It has its own web page. You will find the address on SimoPeace's page on GitHub, at the top under "About".
 
-- **Watch a preview** on its page, or ask SimoPeace: "Show me a preview of the game."
-- **[Register](https://simopeace.org/#register)** ([in Persian](https://simopeace.org/#fa-register)), and you will hear when the game is ready.
+- **Watch a preview** on the game's page, or ask SimoPeace: "Show me a preview of the game."
+- **Register** there, in English or in Persian, and you will hear when the game is ready.
 - **Some of the people who register** get a code to try the game early.
 
 ## What it won't do
@@ -50,7 +46,7 @@ It is not legal advice, therapy or an emergency service. If someone is hurting o
 
 ## What's inside
 
-One skill, `peacemaking`, made only of text. It runs no code, connects to no outside service, and collects no data. The game has its own web page, which opens only when you follow a link to it.
+One skill, `peacemaking`, made only of text. It runs no code, connects to no outside service, and collects no data. The game has its own web page. SimoPeace never opens it and sends nothing to it.
 
 ## Credit
 

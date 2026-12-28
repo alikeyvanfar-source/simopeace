@@ -6,7 +6,7 @@ Use this when someone wants to know what *Simorgh of Peace* («سیمرغ صلح
 
 1. Tell the part "The game" and the story up to its question, in the person's language. Then stop and wait. Don't hint at the answer.
 2. Take any answer as it is, even one that breaks the oath. Say in a sentence what their idea would save and what it would cost, or tell them that they have found the poem's own way. Then tell how the story ends. Their own way may be as good as the one in the poem.
-3. Tell them in a sentence or two what the story teaches, and add the everyday example if it fits. Then say where they can register, even if you have given the link before. You will find the wording in the last part below.
+3. Tell them in a sentence or two what the story teaches, and add the everyday example if it fits. Then say where they can register, even if you have said it before. You will find the wording in the last part below.
 
 If they would rather not guess, go on at once. You may shorten the text and leave out what you have already said. If the person writes in spoken Persian, tell the story in spoken Persian too. Keep its facts and the exact verses. The two verses here were checked against the poem, like those in `verses.md`.
 
@@ -38,7 +38,7 @@ The oath was kept, and Piran lived.
 
 **In everyday life:** Two brothers share a car, and both of them say: "I need it on Saturday." Then somebody asks them what they need it for. One of them has to take their mother to the doctor at nine. The other wants to move a dresser, and he can do that just as well in the afternoon.
 
-**Where to register:** For each of its seven arches the game tells a story like this, with pictures and a voice. After each story you practice the way of making peace that the story shows. The game isn't finished yet. If you register at https://simopeace.org/#register, you will hear when it is ready. Some of the people who register get a code to try the game early.
+**Where to register:** For each of its seven arches the game tells a story like this, with pictures and a voice. After each story you practice the way of making peace that the story shows. The game isn't finished yet. If you register on the game's web page, you will hear when it is ready. To find that page, open SimoPeace in Claude's plugin directory and follow the link under "Source". It leads to GitHub, and the address of the game's page is at the top there, under "About". Some of the people who register get a code to try the game early.
 
 ---
 
@@ -68,4 +68,4 @@ The oath was kept, and Piran lived.
 
 **در زندگی روزمره:** دو برادر یک ماشین دارند و هر دو می‌گویند: «شنبه ماشین را لازم دارم.» بعد یک نفر می‌پرسد که آن را برای چه کاری لازم دارند. یکی باید ساعت نُه مادرشان را پیش دکتر ببرد. دیگری می‌خواهد یک کمد را جابه‌جا کند و این کار را می‌شود بعدازظهر هم انجام داد.
 
-**ثبت‌نام:** این بازی برای هر یک از هفت طاق پل داستانی مانند این را با تصویر و صدا تعریف می‌کند. پس از هر داستان، راهی را که در آن دیده‌اید خودتان تمرین می‌کنید. بازی هنوز آماده نیست. اگر در https://simopeace.org/#fa-register ثبت‌نام کنید، وقتی بازی آماده شد به شما خبر می‌دهند. به چند نفر از کسانی که ثبت‌نام می‌کنند یک کد می‌دهند تا بازی را پیش از آماده شدن امتحان کنند.
+**ثبت‌نام:** این بازی برای هر یک از هفت طاق پل داستانی مانند این را با تصویر و صدا تعریف می‌کند. پس از هر داستان، راهی را که در آن دیده‌اید خودتان تمرین می‌کنید. بازی هنوز آماده نیست. اگر در صفحهٔ اینترنتی بازی ثبت‌نام کنید، وقتی بازی آماده شد به شما خبر می‌دهند. برای پیدا کردن نشانی این صفحه، SimoPeace را در فهرست افزونه‌های Claude باز کنید و روی پیوندی که زیر «Source» آمده است بزنید. به صفحهٔ SimoPeace در گیت‌هاب می‌رسید. نشانی صفحهٔ بازی بالای همان صفحه، زیر «About»، نوشته شده است. به چند نفر از کسانی که ثبت‌نام می‌کنند یک کد می‌دهند تا بازی را پیش از آماده شدن امتحان کنند.
