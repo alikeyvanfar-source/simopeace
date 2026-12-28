@@ -23,7 +23,7 @@ If you see "Workspace plugin upload permission required", you are in a work or s
 
 **[Simorgh of Peace](https://simopeace.org/)** · **[سیمرغ صلح](https://simopeace.org/#fa)**
 
-A story game in English and Persian that teaches the same seven ways of making peace. It isn't finished yet.
+A story game in English and Persian that teaches the seven ways of making peace that SimoPeace uses. It isn't finished yet.
 
 - **Watch a preview** on its page, or ask in the chat: "Show me a preview of the game."
 - **[Register](https://simopeace.org/#register)** ([in Persian](https://simopeace.org/#fa-register)), and you will hear when the game is ready.
@@ -31,7 +31,7 @@ A story game in English and Persian that teaches the same seven ways of making p
 
 ## Good to know
 
-- This is version 1.3.0. A copy added from a ZIP does not update itself; come back here for newer versions.
+- This is version 1.3.2. A copy added from a ZIP does not update itself; come back here for newer versions.
 - It takes no side in politics and doesn't decide who is right in a real war.
 - It is not therapy, legal advice or an emergency service. If someone is hurting or frightening you, it puts your safety first.
 - It is made only of text. It runs no code and connects to no outside service. See the [privacy note](https://github.com/alikeyvanfar-source/simopeace/blob/main/PRIVACY.md).
